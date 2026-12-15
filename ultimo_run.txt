@@ -1,50 +1,42 @@
-2026-11-30 13:11:27 UTC
+2026-12-15 11:31:05 UTC
 
 === Generador de reportes TBD ===
 
 📄 Base de ventas: Base Santi.xlsx
-   35834 filas de venta cargadas.
+   25200 filas de venta cargadas.
 📄 Estructura de clientes: Estructura actualizada 05-11-2026.xlsx
    3600 clientes reales en Estructura (6 filas basura descartadas).
 
-⚠️  Marcas de CERVEZA sin clasificar en codif: {'andes blanca'}
-   1 TBD cuentan en Cerveza pero en ningún segmento (por eso CZA no da igual a CORE+VALUE + ABOVE CORE). Cargales el Segmento en codif.
+📌 22 clientes venden pero todavía no están en la Estructura. Los ubico con la zona y el territorio de la base:
+   571074, 571105, 571140, 571191, 571192, 571219, 571235, 571236, 571255, 571264, 571300, 571330, 571336, 571347, 571416, 571499, 571519, 571521, 571585, 571688, 571693, 571721
 
-📌 14 clientes venden pero todavía no están en la Estructura. Los ubico con la zona y el territorio de la base:
-   571140, 571191, 571192, 571219, 571235, 571255, 571265, 571272, 571300, 571336, 571347, 571394, 571412, 571416
-
-ℹ️  4 clientes de la base quedan afuera (son de otra zona): 437325, 568787, 568788, 571069
+ℹ️  5 clientes de la base quedan afuera (son de otra zona): 568787, 568788, 568790, 568795, 568797
 📄 Negociaciones: TBD+ONLINE 2026.xlsx
-   123 clientes con negociación vigente hoy (93 filas vencidas o futuras, ignoradas).
+   120 clientes con negociación vigente hoy (163 filas vencidas o futuras, ignoradas).
 
 --- Controles ---
-  ✅ Cerveza = Core+Value + Above Core (11251 + 6072 = 17323)
-  ✅ TBD CZA: 16620 -> 17323 (+703)
-  ✅ TBD CORE + VALUE: 10825 -> 11251 (+426)
-  ✅ TBD ABOVE CORE: 5795 -> 6072 (+277)
-  ✅ TBD LATONES: 3716 -> 3826 (+110)
-  ✅ TBD 0.0% + MUL: 2063 -> 2159 (+96)
-  ✅ TBD UNG + AGUA: 15501 -> 16402 (+901)
+  ✅ Cerveza = Core+Value + Above Core (8514 + 3996 = 12510)
+  ℹ️  Sin corrida previa de este mes para comparar (arranca el histórico).
 📄 Objetivos: objetivos_mensuales.xlsx
-   ℹ️  TBD CZA: noviembre está en blanco, sigue el objetivo de octubre.
-   ℹ️  TBD CORE + VALUE: noviembre está en blanco, sigue el objetivo de octubre.
-   ℹ️  TBD ABOVE CORE: noviembre está en blanco, sigue el objetivo de octubre.
-   ℹ️  TBD LATONES: noviembre está en blanco, sigue el objetivo de julio.
-   ℹ️  TBD 0.0% + MUL: noviembre está en blanco, sigue el objetivo de septiembre.
-   ℹ️  TBD UNG + AGUA: noviembre está en blanco, sigue el objetivo de septiembre.
+   ℹ️  TBD CZA: diciembre está en blanco, sigue el objetivo de octubre.
+   ℹ️  TBD CORE + VALUE: diciembre está en blanco, sigue el objetivo de octubre.
+   ℹ️  TBD ABOVE CORE: diciembre está en blanco, sigue el objetivo de octubre.
+   ℹ️  TBD LATONES: diciembre está en blanco, sigue el objetivo de julio.
+   ℹ️  TBD 0.0% + MUL: diciembre está en blanco, sigue el objetivo de septiembre.
+   ℹ️  TBD UNG + AGUA: diciembre está en blanco, sigue el objetivo de septiembre.
    27 vendedores y 4 supervisores con objetivo cargado.
    📝 Supervisor del 450: Eugenia Bianchi (en objetivos figura Euge Bianchi)
-📄 historial_compras.csv: 52313 filas cliente+categoría+mes cargadas.
-   Guardé historial_compras.csv con 52434 filas cliente+categoría+mes.
-   Guardé volumen_mensual.csv con 12848 filas cliente+mes.
+📄 historial_compras.csv: 52434 filas cliente+categoría+mes cargadas.
+   Guardé historial_compras.csv con 56781 filas cliente+categoría+mes.
+   Guardé volumen_mensual.csv con 15131 filas cliente+mes.
 ℹ️  No encontré el Excel de batallas, genero los reportes sin la sección Lotes.
 
 --- Armando reportes por vendedor ---
-   👤 Eugenia Bianchi: 5 territorios, 235 clientes.
-   👤 Juan Somaglia: 8 territorios, 1209 clientes.
+   👤 Eugenia Bianchi: 5 territorios, 234 clientes.
+   👤 Juan Somaglia: 8 territorios, 1213 clientes.
    👤 Santiago Saucedo: 6 territorios, 706 clientes.
-   👤 Aylen Mangold: 8 territorios, 1464 clientes.
-   🗝️  Maestro: 27 territorios, 3614 clientes.
+   👤 Aylen Mangold: 8 territorios, 1469 clientes.
+   🗝️  Maestro: 27 territorios, 3622 clientes.
    👔 Jefe de ventas: 4 zonas, 27 territorios.
 
 🔒 4 tableros de supervisor generados y cifrados.
