@@ -1,27 +1,27 @@
-2026-12-21 11:38:45 UTC
+2026-12-22 11:34:26 UTC
 
 === Generador de reportes TBD ===
 
 📄 Base de ventas: Base Santi.xlsx
-   32291 filas de venta cargadas.
+   34263 filas de venta cargadas.
 📄 Estructura de clientes: Estructura actualizada 05-11-2026.xlsx
    3600 clientes reales en Estructura (6 filas basura descartadas).
 
-📌 32 clientes venden pero todavía no están en la Estructura. Los ubico con la zona y el territorio de la base:
-   571074, 571105, 571140, 571191, 571192, 571219, 571235, 571236, 571255, 571264, 571300, 571312, 571330, 571336, 571347, 571412, 571416, 571417, 571499, 571510, 571515, 571519, 571521, 571585, 571688, 571693, 571712, 571721, 571738, 571767, 571790, 571843
+📌 34 clientes venden pero todavía no están en la Estructura. Los ubico con la zona y el territorio de la base:
+   571074, 571105, 571140, 571191, 571192, 571219, 571235, 571236, 571255, 571264, 571300, 571312, 571330, 571336, 571347, 571412, 571416, 571417, 571499, 571510, 571515, 571519, 571521, 571585, 571688, 571693, 571712, 571721, 571738, 571767, 571790, 571843, 571862, 571864
 
 ℹ️  6 clientes de la base quedan afuera (son de otra zona): 568787, 568788, 568790, 568795, 568797, 571069
 📄 Negociaciones: TBD+ONLINE 2026.xlsx
    119 clientes con negociación vigente hoy (183 filas vencidas o futuras, ignoradas).
 
 --- Controles ---
-  ✅ Cerveza = Core+Value + Above Core (10536 + 5308 = 15844)
-  ✅ TBD CZA: 12510 -> 15844 (+3334)
-  ✅ TBD CORE + VALUE: 8514 -> 10536 (+2022)
-  ✅ TBD ABOVE CORE: 3996 -> 5308 (+1312)
-  ✅ TBD LATONES: 2739 -> 3448 (+709)
-  ✅ TBD 0.0% + MUL: 1702 -> 2157 (+455)
-  ✅ TBD UNG + AGUA: 11452 -> 14497 (+3045)
+  ✅ Cerveza = Core+Value + Above Core (11032 + 5763 = 16795)
+  ✅ TBD CZA: 15844 -> 16795 (+951)
+  ✅ TBD CORE + VALUE: 10536 -> 11032 (+496)
+  ✅ TBD ABOVE CORE: 5308 -> 5763 (+455)
+  ✅ TBD LATONES: 3448 -> 3639 (+191)
+  ✅ TBD 0.0% + MUL: 2157 -> 2308 (+151)
+  ✅ TBD UNG + AGUA: 14497 -> 15322 (+825)
 📄 Objetivos: objetivos_mensuales.xlsx
    ℹ️  TBD CZA: diciembre está en blanco, sigue el objetivo de octubre.
    ℹ️  TBD CORE + VALUE: diciembre está en blanco, sigue el objetivo de octubre.
@@ -31,17 +31,17 @@
    ℹ️  TBD UNG + AGUA: diciembre está en blanco, sigue el objetivo de septiembre.
    27 vendedores y 4 supervisores con objetivo cargado.
    📝 Supervisor del 450: Eugenia Bianchi (en objetivos figura Euge Bianchi)
-📄 historial_compras.csv: 56781 filas cliente+categoría+mes cargadas.
-   Guardé historial_compras.csv con 57327 filas cliente+categoría+mes.
-   Guardé volumen_mensual.csv con 15345 filas cliente+mes.
+📄 historial_compras.csv: 57327 filas cliente+categoría+mes cargadas.
+   Guardé historial_compras.csv con 57421 filas cliente+categoría+mes.
+   Guardé volumen_mensual.csv con 15372 filas cliente+mes.
 ℹ️  No encontré el Excel de batallas, genero los reportes sin la sección Lotes.
 
 --- Armando reportes por vendedor ---
    👤 Eugenia Bianchi: 5 territorios, 236 clientes.
-   👤 Juan Somaglia: 8 territorios, 1216 clientes.
+   👤 Juan Somaglia: 8 territorios, 1218 clientes.
    👤 Santiago Saucedo: 6 territorios, 706 clientes.
    👤 Aylen Mangold: 8 territorios, 1474 clientes.
-   🗝️  Maestro: 27 territorios, 3632 clientes.
+   🗝️  Maestro: 27 territorios, 3634 clientes.
    👔 Jefe de ventas: 4 zonas, 27 territorios.
 
 🔒 4 tableros de supervisor generados y cifrados.
