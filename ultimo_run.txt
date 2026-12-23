@@ -1,27 +1,30 @@
-2026-12-22 11:34:26 UTC
+2026-12-23 12:26:00 UTC
 
 === Generador de reportes TBD ===
 
 📄 Base de ventas: Base Santi.xlsx
-   34263 filas de venta cargadas.
+   35848 filas de venta cargadas.
 📄 Estructura de clientes: Estructura actualizada 05-11-2026.xlsx
    3600 clientes reales en Estructura (6 filas basura descartadas).
+
+⚠️  Marcas de CERVEZA sin clasificar en codif: {'patagonia keller', 'patagonia west'}
+   2 TBD cuentan en Cerveza pero en ningún segmento (por eso CZA no da igual a CORE+VALUE + ABOVE CORE). Cargales el Segmento en codif.
 
 📌 34 clientes venden pero todavía no están en la Estructura. Los ubico con la zona y el territorio de la base:
    571074, 571105, 571140, 571191, 571192, 571219, 571235, 571236, 571255, 571264, 571300, 571312, 571330, 571336, 571347, 571412, 571416, 571417, 571499, 571510, 571515, 571519, 571521, 571585, 571688, 571693, 571712, 571721, 571738, 571767, 571790, 571843, 571862, 571864
 
-ℹ️  6 clientes de la base quedan afuera (son de otra zona): 568787, 568788, 568790, 568795, 568797, 571069
+ℹ️  7 clientes de la base quedan afuera (son de otra zona): 437325, 568787, 568788, 568790, 568795, 568797, 571069
 📄 Negociaciones: TBD+ONLINE 2026.xlsx
-   119 clientes con negociación vigente hoy (183 filas vencidas o futuras, ignoradas).
+   118 clientes con negociación vigente hoy (197 filas vencidas o futuras, ignoradas).
 
 --- Controles ---
-  ✅ Cerveza = Core+Value + Above Core (11032 + 5763 = 16795)
-  ✅ TBD CZA: 15844 -> 16795 (+951)
-  ✅ TBD CORE + VALUE: 10536 -> 11032 (+496)
-  ✅ TBD ABOVE CORE: 5308 -> 5763 (+455)
-  ✅ TBD LATONES: 3448 -> 3639 (+191)
-  ✅ TBD 0.0% + MUL: 2157 -> 2308 (+151)
-  ✅ TBD UNG + AGUA: 14497 -> 15322 (+825)
+  ❌ Cerveza 17490 != Core+Value + Above Core (17488), diferencia 2
+  ✅ TBD CZA: 16795 -> 17490 (+695)
+  ✅ TBD CORE + VALUE: 11032 -> 11419 (+387)
+  ✅ TBD ABOVE CORE: 5763 -> 6069 (+306)
+  ✅ TBD LATONES: 3639 -> 3767 (+128)
+  ✅ TBD 0.0% + MUL: 2308 -> 2411 (+103)
+  ✅ TBD UNG + AGUA: 15322 -> 16028 (+706)
 📄 Objetivos: objetivos_mensuales.xlsx
    ℹ️  TBD CZA: diciembre está en blanco, sigue el objetivo de octubre.
    ℹ️  TBD CORE + VALUE: diciembre está en blanco, sigue el objetivo de octubre.
@@ -31,9 +34,9 @@
    ℹ️  TBD UNG + AGUA: diciembre está en blanco, sigue el objetivo de septiembre.
    27 vendedores y 4 supervisores con objetivo cargado.
    📝 Supervisor del 450: Eugenia Bianchi (en objetivos figura Euge Bianchi)
-📄 historial_compras.csv: 57327 filas cliente+categoría+mes cargadas.
-   Guardé historial_compras.csv con 57421 filas cliente+categoría+mes.
-   Guardé volumen_mensual.csv con 15372 filas cliente+mes.
+📄 historial_compras.csv: 57421 filas cliente+categoría+mes cargadas.
+   Guardé historial_compras.csv con 57530 filas cliente+categoría+mes.
+   Guardé volumen_mensual.csv con 15404 filas cliente+mes.
 ℹ️  No encontré el Excel de batallas, genero los reportes sin la sección Lotes.
 
 --- Armando reportes por vendedor ---
@@ -46,6 +49,9 @@
 
 🔒 4 tableros de supervisor generados y cifrados.
    Links y PINs: claves_supervisores.json (repo privado).
+
+🚨 CONTROLES CON PROBLEMAS:
+   - Cerveza no cierra con los segmentos: sobran 2 TBD sin segmento. Falta cargar alguna marca en codif.
 
 ✅ Generé 27 reportes en la carpeta 'salida/'.
    Mandale a cada vendedor el HTML de su VE (por WhatsApp, mail, lo que uses).
